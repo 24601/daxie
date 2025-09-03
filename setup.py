@@ -10,7 +10,7 @@ setup(
         "protobuf==6.31.1",
         "scipy==1.15.3",
         "setuptools==80.9.0",
-        "torch==2.7.1",
+        "torch==2.8.0",
         "viser==0.2.23",
         "yourdfpy==0.0.57",
         "pyroki @ git+https://github.com/chungmin99/pyroki.git@f234516",
